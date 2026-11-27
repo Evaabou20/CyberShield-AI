@@ -1,0 +1,28 @@
+# Sensitive credentials
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Local agent memory
+cybershield_memory.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Gradio temporary files
+.gradio/
+flagged/
+
+# Operating system files
+.DS_Store
+Thumbs.db
