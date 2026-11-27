@@ -246,7 +246,7 @@ Users should submit only fictional or sanitized security information because sub
 **Eva Abou Harb**
 
 Artificial Intelligence and Robotics Student  
-Houston Community College
+Houston City College
 
 - [GitHub](https://github.com/Evaabou20)
 - [LinkedIn](https://www.linkedin.com/in/eva-abou-harb-339159278/)
