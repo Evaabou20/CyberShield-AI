@@ -19,6 +19,18 @@ The system integrates generative AI, external threat intelligence, reinforcement
 
 CyberShield AI follows a planning-then-execution architecture that dynamically organizes tasks, monitors execution progress, and adapts to service failures.
 
+## Final Project Deliverables
+
+The following resources provide a complete overview and demonstration of CyberShield AI.
+
+| Deliverable | Description | Access |
+|---|---|---|
+| Technical Report | System architecture, implementation, evaluation, and safety considerations | [View PDF](./FN_Report_EvaAbouHarb_Individual_ITAI2376.pdf) |
+| Demonstration Video | Interactive demonstration of the agent's capabilities and security assessments | [Download MP4](https://github.com/Evaabou20/CyberShield-AI/releases/download/v1.0.0/FN_Demo_EvaAbouHarb_Individual_ITAI2376.mp4) |
+| Official Release | CyberShield AI v1.0.0 and release documentation | [View Release](https://github.com/Evaabou20/CyberShield-AI/releases/tag/v1.0.0) |
+
+The demonstration was recorded using a local Windows deployment of the Gradio interface due to temporary availability issues with the Colab sharing service.
+
 ## Key Features
 
 - Automated security input classification and validation.
